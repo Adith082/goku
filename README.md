@@ -159,13 +159,13 @@ CREATE TABLE IF NOT EXISTS resources (
 Convert a JSON file to YAML:
 
 ```bash
-goku -i config.json -o yaml
+goku -i testdata/sample.json -o yaml
 ```
 
 Convert a YAML file to JSON:
 
 ```bash
-goku -i config.yaml -o json
+goku -i testdata/sample.yaml -o json
 ```
 
 **Flags:**

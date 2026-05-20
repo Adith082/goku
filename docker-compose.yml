@@ -1,0 +1,18 @@
+# docker-compose.yml
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: goku_db
+    environment:
+      POSTGRES_USER: goku
+      POSTGRES_PASSWORD: goku_secret
+      POSTGRES_DB: goku_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - goku_pgdata:/var/lib/postgresql/data
+
+volumes:
+  goku_pgdata:

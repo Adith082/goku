@@ -325,21 +325,6 @@ docker compose down -v
 
 ---
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feat/your-feature-name`
-3. Commit your changes using [Conventional Commits](https://www.conventionalcommits.org/):
-   ```
-   feat: add support for TOML output format
-   fix: handle empty YAML files gracefully
-   docs: update usage examples in README
-   ```
-4. Push to your fork: `git push origin feat/your-feature-name`
-5. Open a Pull Request against `main`
-
----
-
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
